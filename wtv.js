@@ -29,7 +29,7 @@ if(window.self!==window.top){//If the current window isn't the top one...
 	}
 	on(window,'message',doInit);//Then once that message is recieved, start other functions
 	function doInit(e){
-		// support message formats where e.data may be an object or a simple string
+		// Support message formats where e.data may be an object or a simple string
 		var t = null;
 		try{ t = e && e.data && (typeof e.data === 'object' ? e.data.type : e.data); }catch(err){}
 		if(t=== 'Yes, I am the real coltonsr77!' || t==='WebTV' || t==='MSNTV' || t==='WebTV-Host' || t==='HostReady'){
@@ -73,7 +73,7 @@ if(window.self!==window.top){//If the current window isn't the top one...
 				}else{showAlert(`Usage: showCustomAlert('Alert text', 'Image URL', 'Button Label', 'Button Action Code'); Use 'none' if you don't want to specify part of a dialog.`);}
 			}catch(error){
 				parent.postMessage({type:'alertSound',sound:`audio/doh.mp3`},'*');
-				showCustomAlert(`D'oh! ${error} | See console for details.`, 'images/JSAlert.svg', 'Dang it...', 'none');
+				showCustomAlert(`D'oh! ${error} | See console for details.`, 'https://github.com/coltonsr77/WebTV-HD-Updated/images/JSAlert.svg', 'Dang it...', 'none');
 				console.log(error);
 			}
 		}
