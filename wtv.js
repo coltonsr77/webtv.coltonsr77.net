@@ -72,7 +72,7 @@ if(window.self!==window.top){//If the current window isn't the top one...
 					parent.postMessage({type:'showCustomAlert'},'*');
 				}else{showAlert(`Usage: showCustomAlert('Alert text', 'Image URL', 'Button Label', 'Button Action Code'); Use 'none' if you don't want to specify part of a dialog.`);}
 			}catch(error){
-				parent.postMessage({type:'alertSound',sound:`audio/doh.mp3`},'*');
+				parent.postMessage({type:'alertSound',sound:`https://github.com/coltonsr77/WebTV-HD=Updated/audio/doh.mp3`},'*');
 				showCustomAlert(`D'oh! ${error} | See console for details.`, 'https://github.com/coltonsr77/WebTV-HD-Updated/images/JSAlert.svg', 'Dang it...', 'none');
 				console.log(error);
 			}
